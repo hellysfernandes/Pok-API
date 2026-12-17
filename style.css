@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+main {
+    background-color: white;
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+h1 {
+    color: #333;
+}
+
+form {
+    margin: 20px 0;
+}
+
+input {
+    padding: 10px;
+    width: 60%;
+}
+
+button {
+    padding: 10px;
+    background-color: #2878a8;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#aviso {
+    color: #b22222;
+}
+
+#dados-pokemon {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+#imagem {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
+
+#nome-pokemon {
+    text-transform: capitalize;
+}
+
+@media (max-width: 480px) {
+    main {
+        margin: 20px auto;
+    }
+
+    input {
+        width: 55%;
+    }
+}

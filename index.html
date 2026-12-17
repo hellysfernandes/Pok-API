@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Pokémon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Pesquisa de Pokémon</h1>
+        <p>Informe o nome para consultar os dados.</p>
+
+        <form id="form-pokemon">
+            <input type="text" id="nome" placeholder="Nome do Pokémon">
+            <button type="submit">Consultar</button>
+        </form>
+
+        <p id="aviso"></p>
+
+        <section id="dados-pokemon" hidden>
+            <h2 id="nome-pokemon"></h2>
+            <img id="imagem" src="" alt="Imagem do Pokémon">
+            <p>Tipo: <span id="tipo"></span></p>
+            <p>Altura: <span id="altura"></span></p>
+        </section>
+    </main>
+</body>
+</html>
